@@ -1,0 +1,20 @@
+body {
+    background-color: #fdf7f2;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.table thead {
+    background-color: #7a1f1f;
+    color: #ffffff;
+}
+
+.badge-activo {
+    background-color: #1f7a3d;
+}
+
+.badge-inactivo {
+    background-color: #a3a3a3;
+}
