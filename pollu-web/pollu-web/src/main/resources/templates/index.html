@@ -16,6 +16,12 @@
                 <li class="nav-item"><a class="nav-link" href="/rol">Roles</a></li>
                 <li class="nav-item"><a class="nav-link" href="/sucursal">Sucursales</a></li>
                 <li class="nav-item"><a class="nav-link" href="/usuario">Usuarios</a></li>
+                <li class="nav-item"><a class="nav-link" href="/cliente">Clientes</a></li>
+                <li class="nav-item"><a class="nav-link" href="/distrito">Distritos</a></li>
+                <li class="nav-item"><a class="nav-link" href="/tipo-documento">Tipos de documento</a></li>
+                <li class="nav-item"><a class="nav-link" href="/mesa">Mesas</a></li>
+                <li class="nav-item"><a class="nav-link" href="/reserva">Reservas</a></li>
+                <li class="nav-item"><a class="nav-link" href="/estado-reserva">Estados de reserva</a></li>
             </ul>
         </div>
     </div>
@@ -57,6 +63,67 @@
                 </div>
             </div>
         </div>
+
+         <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Clientes</h5>
+                    <p class="card-text text-muted">Administra las cuentas de los clientes.</p>
+                    <a th:href="@{/cliente}" class="btn btn-outline-danger">Ir a Clientes</a>
+                </div>
+            </div>
+        </div>
+
+         <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Distritos</h5>
+                    <p class="card-text text-muted">Administra los distritos de la ciudad.</p>
+                    <a th:href="@{/distrito}" class="btn btn-outline-danger">Ir a Distritos</a>
+                </div>
+            </div>
+        </div>
+
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Tipo Documento</h5>
+                    <p class="card-text text-muted">Administra los tipos de documentos.</p>
+                    <a th:href="@{/tipo-documento}" class="btn btn-outline-danger">Ir a Tipos de Documento</a>
+                </div>
+            </div>
+        </div>
+
+         <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Mesa</h5>
+                    <p class="card-text text-muted">Administra las mesas del restaurante.</p>
+                    <a th:href="@{/mesa}" class="btn btn-outline-danger">Ir a Mesas</a>
+                </div>
+            </div>
+        </div>
+
+         <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Reservas</h5>
+                    <p class="card-text text-muted">Administra las reservas del restaurante.</p>
+                    <a th:href="@{/reserva}" class="btn btn-outline-danger">Ir a Reservas</a>
+                </div>
+            </div>
+        </div>
+
+         <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Estados de Reserva</h5>
+                    <p class="card-text text-muted">Administra los estados de las reservas.</p>
+                    <a th:href="@{/estado-reserva}" class="btn btn-outline-danger">Ir a Estados de Reserva</a>
+                </div>
+            </div>
+        </div>
+
     </div>
 </div>
 
